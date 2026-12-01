@@ -4,7 +4,7 @@ You’ll need an Android TV device, such as an NVIDIA Shield, and a computer or 
 
 ## Download the installer
 
-[**Download Seo-AndroidTV-1.0.0.apk**](https://github.com/dwdevaux-cmd/seo-android-tv/releases/download/v1.0.0/Seo-AndroidTV-1.0.0.apk) · [Download SHA-256 checksum](https://github.com/dwdevaux-cmd/seo-android-tv/releases/download/v1.0.0/Seo-AndroidTV-1.0.0.apk.sha256) · [Browse all releases](https://github.com/dwdevaux-cmd/seo-android-tv/releases)
+[**Download Seo-AndroidTV-1.0.0.apk**](https://github.com/SeoMediaPlayer/seo-android-tv/releases/download/v1.0.0/Seo-AndroidTV-1.0.0.apk) · [Download SHA-256 checksum](https://github.com/SeoMediaPlayer/seo-android-tv/releases/download/v1.0.0/Seo-AndroidTV-1.0.0.apk.sha256) · [Browse all releases](https://github.com/SeoMediaPlayer/seo-android-tv/releases)
 
 Choose **Seo-AndroidTV-1.0.0.apk**. An APK is the file you open on your TV to install Seó. The `.sha256` file is for checking the download.
 

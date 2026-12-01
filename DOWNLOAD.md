@@ -2,11 +2,11 @@
 
 Seó is a free, ad-free app for watching and listening to your Plex library on Android TV.
 
-[**Download Seo-AndroidTV-1.0.0.apk**](https://github.com/dwdevaux-cmd/seo-android-tv/releases/download/v1.0.0/Seo-AndroidTV-1.0.0.apk) · [Download SHA-256 checksum](https://github.com/dwdevaux-cmd/seo-android-tv/releases/download/v1.0.0/Seo-AndroidTV-1.0.0.apk.sha256) · [Browse all releases](https://github.com/dwdevaux-cmd/seo-android-tv/releases)
+[**Download Seo-AndroidTV-1.0.0.apk**](https://github.com/SeoMediaPlayer/seo-android-tv/releases/download/v1.0.0/Seo-AndroidTV-1.0.0.apk) · [Download SHA-256 checksum](https://github.com/SeoMediaPlayer/seo-android-tv/releases/download/v1.0.0/Seo-AndroidTV-1.0.0.apk.sha256) · [Browse all releases](https://github.com/SeoMediaPlayer/seo-android-tv/releases)
 
 **Version:** 1.0.0 · **Package ID:** `io.github.dwdevaux_cmd.seo.androidtv` · **Requires:** Android TV 6.0 or later
 
-NVIDIA Shield was the primary device used for release acceptance. If a download link fails, open [GitHub Releases](https://github.com/dwdevaux-cmd/seo-android-tv/releases), choose **Seó 1.0.0 for Android TV**, and click **Seo-AndroidTV-1.0.0.apk**. On the release page, expand **Assets** if the list is collapsed. The installer ends in `.apk`. The file ending in `.sha256` is for checking the download.
+NVIDIA Shield was the primary device used for release acceptance. If a download link fails, open [GitHub Releases](https://github.com/SeoMediaPlayer/seo-android-tv/releases), choose **Seó 1.0.0 for Android TV**, and click **Seo-AndroidTV-1.0.0.apk**. On the release page, expand **Assets** if the list is collapsed. The installer ends in `.apk`. The file ending in `.sha256` is for checking the download.
 
 <!-- Screenshot placement: assets/screenshots/github-release-download.png. Caption: On the Seó release page, click Seo-AndroidTV-1.0.0.apk to download the installer. The checksum is the next file. -->
 

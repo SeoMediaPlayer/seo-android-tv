@@ -114,4 +114,4 @@ For privacy questions or requests concerning information voluntarily supplied to
 
 Official repository:
 
-<https://github.com/dwdevaux-cmd/seo-android-tv>
+<https://github.com/SeoMediaPlayer/seo-android-tv>

@@ -6,7 +6,7 @@ Seó (pronounced “show”) is a free, ad-free app for enjoying your Plex movie
 
 ## Download Seó
 
-[**Download Seo-AndroidTV-1.0.0.apk**](https://github.com/dwdevaux-cmd/seo-android-tv/releases/download/v1.0.0/Seo-AndroidTV-1.0.0.apk) · [Download SHA-256 checksum](https://github.com/dwdevaux-cmd/seo-android-tv/releases/download/v1.0.0/Seo-AndroidTV-1.0.0.apk.sha256) · [Browse all releases](https://github.com/dwdevaux-cmd/seo-android-tv/releases)
+[**Download Seo-AndroidTV-1.0.0.apk**](https://github.com/SeoMediaPlayer/seo-android-tv/releases/download/v1.0.0/Seo-AndroidTV-1.0.0.apk) · [Download SHA-256 checksum](https://github.com/SeoMediaPlayer/seo-android-tv/releases/download/v1.0.0/Seo-AndroidTV-1.0.0.apk.sha256) · [Browse all releases](https://github.com/SeoMediaPlayer/seo-android-tv/releases)
 
 **Version:** 1.0.0 · **Package ID:** `io.github.dwdevaux_cmd.seo.androidtv` · **Requires:** Android TV 6.0 or later
 
@@ -43,7 +43,7 @@ NVIDIA Shield was the primary device used for release acceptance.
 
 ## Help and feedback
 
-Seó is published by **Seó**. Use [GitHub Issues](https://github.com/dwdevaux-cmd/seo-android-tv/issues) for general support. For private licensing, privacy, or security inquiries, email [seo.mediaplayer@gmail.com](mailto:seo.mediaplayer@gmail.com).
+Seó is published by **Seó**. Use [GitHub Issues](https://github.com/SeoMediaPlayer/seo-android-tv/issues) for structured bug reports. For discussion, questions, and feedback, join [r/SeoMediaPlayer](https://www.reddit.com/r/SeoMediaPlayer/). For private licensing, privacy, or security inquiries, email [seo.mediaplayer@gmail.com](mailto:seo.mediaplayer@gmail.com).
 
 [User manual](manual/README.md) · [Troubleshooting](manual/troubleshooting.md) · [FAQ](manual/faq.md) · [Report a bug](SUPPORT.md) · [Security reports](SECURITY.md)
 
