@@ -1,0 +1,78 @@
+{
+  "name": "Plex connection",
+  "description": "Report a Plex pairing or library connection problem",
+  "body": [
+    {
+      "type": "markdown",
+      "attributes": {
+        "value": "Reports are public. Remove account names, private addresses, PINs, tokens, cookies, passwords, API keys, and library details from text and screenshots. Security vulnerabilities should use private reporting."
+      }
+    },
+    {
+      "type": "input",
+      "id": "version",
+      "attributes": {
+        "label": "Seó version",
+        "description": "See Settings → About."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "input",
+      "id": "environment",
+      "attributes": {
+        "label": "Device and Android TV version",
+        "description": "Share the model and OS version only."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "steps",
+      "attributes": {
+        "label": "Steps to reproduce",
+        "description": "Was the server accessible in Plex Web for the same account and profile? State local or remote only."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "expected",
+      "attributes": {
+        "label": "Expected behavior",
+        "description": "Describe the result you wanted."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "actual",
+      "attributes": {
+        "label": "Actual behavior or current limitation",
+        "description": "Describe what you saw or what currently prevents the proposed workflow."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "evidence",
+      "attributes": {
+        "label": "Sanitized screenshots or diagnostic details",
+        "description": "Attach only reviewed, redacted material."
+      },
+      "validations": {
+        "required": false
+      }
+    }
+  ]
+}
