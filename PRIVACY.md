@@ -23,6 +23,7 @@ Seó may store the following information locally:
 - Optional TMDB API credentials.
 - Optional Seerr session information.
 - Cached artwork and metadata.
+- Personal Live TV channel definitions, schedules, favorites, and optional user-supplied M3U stream or XMLTV guide addresses.
 - Information necessary to maintain application functionality.
 
 Plex credentials, TMDB credentials and saved Seerr session information use encrypted local storage backed by Android Keystore.
@@ -37,6 +38,7 @@ Credential storage is excluded from Seó's Android backup rules. Other eligible 
 | Plex Media Server | Media and artwork requests, playback progress, watched status and other library-related operations. |
 | TMDB, when configured | User-supplied API credentials, title searches, metadata identifiers, artwork and related catalog requests. |
 | Seerr, when configured | Authentication, title searches, availability information and media requests authorized by the user. |
+| User-configured Live TV sources | Playlist, program guide, logo, and stream requests sent to the sources you configure. Stream or guide URLs can include credentials supplied by you; Seó does not send your Plex credentials to those sources. |
 | External trailer applications | Information necessary to open the selected trailer in a compatible external application. |
 
 These services operate independently of Seó and may collect or retain information according to their own privacy policies and configurations.

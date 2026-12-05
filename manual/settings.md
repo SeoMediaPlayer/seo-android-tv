@@ -6,7 +6,7 @@ Open **Settings** in the left rail. Move to a category to view its options. Defa
 
 ## General
 
-**Cinematic Backgrounds** defaults to on and controls the background presentation. **Appearance** shows the current theme information.
+**Cinematic Backgrounds** defaults to on and controls the background presentation. **Application Theme** lets you choose Red or Green. Red is the default, and Seó remembers your selection.
 
 ## Playback
 
@@ -16,7 +16,7 @@ Open **Settings** in the left rail. Move to a category to view its options. Defa
 |---|---|---|
 | **Ask before resuming** | Off | Shows a resume choice on eligible videos with saved progress. |
 | **Movie & Collection Themes** | Off | Allows available themes to play on movie or collection details. |
-| **Theme Volume** | 20% | Advances through settings from 0% to 50% in five-point steps. |
+| **Theme Volume** | 20% | Offers 0% to 50% in five-point steps. |
 | **Automatically play the next episode** | Off | Starts the next available episode after the **Up Next** countdown. Use **Cancel** to stop it. |
 | **Video audio output** | Device automatic | Switches between the Android/device policy and **Decode to PCM**. |
 | **Match video frame rate** | Off | Lets Seó request a playback display frame rate where the device supports it. |
@@ -36,7 +36,7 @@ Open **Settings** in the left rail. Move to a category to view its options. Defa
 
 ## Music Display
 
-**Now Playing visual** cycles through **Album art** (the default), **Ambient particles**, and **Minimal**. **Switch to minimal when idle** defaults to off, with one, three, five or ten minutes available. **Dim idle display** defaults to on and dims the player in its idle mode.
+**Now Playing visual** offers **Album art** (the default), **Ambient particles**, and **Minimal**. **Switch to minimal when idle** defaults to off, with one, three, five or ten minutes available. **Dim idle display** defaults to on and dims the player in its idle mode.
 
 ## Plex Server
 
@@ -45,6 +45,10 @@ This screen shows server connection, server address, account, and active Plex Ho
 ## Discover
 
 Use **Discover catalog access** to configure or remove your TMDB read token. Use **Discover and Seerr** for the optional request service. **Filmography** explains additional catalog information. See [Discover](discover.md) and [Seerr configuration](seerr-configuration.md).
+
+## Live TV
+
+Open **Settings → Live TV** to manage personal channels, choose a Compact or Cinematic guide, and configure supported preview, guide, and source options. New channels can use Plex collections. Add your own authorized stream or playlist and optional XMLTV guide where supported.
 
 ## About
 

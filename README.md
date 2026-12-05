@@ -6,9 +6,9 @@ Seó (pronounced “show”) is a free, ad-free app for enjoying your Plex movie
 
 ## Download Seó
 
-[**Download Seo-AndroidTV-1.0.0.apk**](https://github.com/SeoMediaPlayer/seo-android-tv/releases/download/v1.0.0/Seo-AndroidTV-1.0.0.apk) · [Download SHA-256 checksum](https://github.com/SeoMediaPlayer/seo-android-tv/releases/download/v1.0.0/Seo-AndroidTV-1.0.0.apk.sha256) · [Browse all releases](https://github.com/SeoMediaPlayer/seo-android-tv/releases)
+[**Download Seo-AndroidTV-1.1.0.apk**](https://github.com/SeoMediaPlayer/seo-android-tv/releases/download/v1.1.0/Seo-AndroidTV-1.1.0.apk) · [Download SHA-256 checksum](https://github.com/SeoMediaPlayer/seo-android-tv/releases/download/v1.1.0/Seo-AndroidTV-1.1.0.apk.sha256) · [Release notes](https://github.com/SeoMediaPlayer/seo-android-tv/releases/tag/v1.1.0) · [Browse all releases](https://github.com/SeoMediaPlayer/seo-android-tv/releases)
 
-**Version:** 1.0.0 · **Package ID:** `io.github.dwdevaux_cmd.seo.androidtv` · **Requires:** Android TV 6.0 or later
+**Version:** 1.1.0 · **Package ID:** `io.github.dwdevaux_cmd.seo.androidtv` · **Requires:** Android TV 6.0 or later
 
 NVIDIA Shield was the primary device used for release acceptance.
 
@@ -18,12 +18,15 @@ NVIDIA Shield was the primary device used for release acceptance.
 
 ## What you can do
 
+Red remains the default. To switch to Emerald Noir, open **Settings → General → Application Theme → Green**. Your choice is saved.
+
 | Feature | How it works |
 |---|---|
 | **Cinematic Home** | Browse featured titles and shelves for Continue Watching, Up Next and recent additions. Adjust cinematic backgrounds in Settings. |
 | **Movies and TV** | Browse and search your Plex libraries, switch between seasons and episodes, and resume videos from saved progress. |
 | **Plex Home** | Select a household profile and unlock it with its Plex Home PIN when required. Your profile determines library access and watch history. |
-| **Collections and franchises** | Browse movies and television in a vertical poster grid. Resume an in-progress movie, play the next unwatched title, or manage available theme music. |
+| **Collections and franchises** | Browse collections, resume an in-progress movie, and play the next unwatched title. Green uses cinematic artwork with backdrop fallbacks. |
+| **Personal Live TV** | Build a lineup from your Plex collections and browse current and upcoming programs. Use the Compact or Cinematic guide, favorites, groups, and on-screen reminders. Bring your own authorized M3U streams and XMLTV listings. |
 | **Music and playlists** | Browse artists, albums, tracks and Plex playlists. Manage the queue, open Now Playing, and view available lyrics. |
 | **Discover and requests** | Connect TMDB to browse its catalog and find matches in your Plex library. Optionally connect Seerr to review and submit eligible requests using your account permissions. |
 | **Playback controls** | Seek, choose available audio and subtitles, and use chapter or skip controls where the title supports them. Open **Stats for Geeks** for available playback and Plex delivery details. |
@@ -31,6 +34,10 @@ NVIDIA Shield was the primary device used for release acceptance.
 ## Screenshots
 
 [Browse the full-screen gallery](SCREENSHOTS.md) for Movies, Television, Collections, Music, playback controls, and setup.
+
+## Already installed?
+
+Open the signed 1.1.0 APK on your TV and choose **Update**. Keep your existing installation to retain compatible settings and sign-in state. [Upgrade guide](manual/updating.md)
 
 ## First time here?
 
