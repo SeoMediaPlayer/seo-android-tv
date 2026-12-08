@@ -2,6 +2,8 @@
 
 Open **Settings → Player Experience**. Use Up and Down to move between settings, then Left and Right to choose a value and OK to save it. The defaults below apply to a fresh installation. An upgrade can retain previous choices.
 
+![Red Player Experience settings with auto play, the countdown and Passout Protection](../assets/screenshots/v1.2.0/red-player-experience.png)
+
 | Setting | Available values | Default and behavior |
 | --- | --- | --- |
 | **Automatically play the next episode** | On, Off | Off. Applies when Seó can resolve a next episode. |

@@ -8,7 +8,11 @@ Open **Settings** in the left rail. Move to a category to view its options. Defa
 
 Red keeps the familiar navigation and title-detail layouts. Green (Emerald Noir) changes the layout as well as the accent color. It uses a wider sidebar, more prominent landscape artwork, cinematic collection cards and an episode list beside the selected episode’s details. Both themes use the same media, histories, guide and playback preferences.
 
+![Red General Settings with the Red and Green choices and the clock](../assets/screenshots/v1.2.0/red-general-clock.png)
+
 ## Appearance and clock
+
+![Red Appearance settings for clock visibility, time format and display during pause](../assets/screenshots/v1.2.0/red-appearance-clock.png)
 
 Open **Settings → Appearance**. **Display Clock** defaults to on and shows the device’s local time on browsing screens. **Time Format** offers **12-hour** (default) and **24-hour**. **Show Clock During Pause** defaults to on and applies when display is enabled and a supported movie or episode is genuinely paused. Active video playback and Live TV tuning do not show the clock.
 

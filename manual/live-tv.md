@@ -13,7 +13,15 @@ Use **Edit Sources** to add, reorder or remove sources. **Visible in Guide** hid
 
 The lineup and channel surfing follow alphabetical channel names. Seó uses available artwork for channels and programs. Where the channel editor offers a custom logo, use an authorized HTTPS image URL without query parameters.
 
+| Manage Channels | Choose a Plex source |
+| --- | --- |
+| ![Red Manage Channels with an empty filtered list](../assets/screenshots/v1.2.0/red-channel-management.png) | ![Red source picker with Movies, TV Shows, Episodes and Collections](../assets/screenshots/v1.2.0/red-create-channel.png) |
+
 ## On Now, On Later and Live Guide
+
+![Green Compact Live Guide with channel identifiers and logos covered](../assets/screenshots/v1.2.0/green-compact-guide.png)
+
+Compact mode is shown with the information banner off.
 
 - **On Now** browses programs that are airing. **On Later** browses upcoming programming. Highlight a title for available artwork, timing and descriptions.
 - **Live Guide** arranges channels and programs along a timeline. Select an airing program to tune, or open an upcoming program for its details and reminder options. Use groups and favorites to narrow the view.
@@ -47,6 +55,12 @@ From the sidebar select **Settings → Live TV**. Use the directional pad to foc
 | **Enhanced Tuning** | Channel identification banner, a 3-, 5-, 7- or 10-second banner duration (default 5), Enhanced channel surfing, Quick Channel Guide and Remember last watched channel. Quick Channel Guide requires enhanced surfing. These switches default to on. |
 
 **Program Reminders** lists reminders you have set in the guide. **Backup and Restore**, also in Guide Options, provides local channel configuration backup tools. Keep backup files private.
+
+| Guide Options | Enhanced Tuning |
+| --- | --- |
+| ![Red Guide Options with guide modes and preview settings](../assets/screenshots/v1.2.0/red-guide-options.png) | ![Green Enhanced Tuning with banner, surfing and Quick Channel Guide settings](../assets/screenshots/v1.2.0/green-tuning-options.png) |
+
+[Both themes in the screenshot gallery](../SCREENSHOTS.md#personal-live-tv)
 
 ## Authorized streams and XMLTV
 

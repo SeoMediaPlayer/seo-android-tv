@@ -16,6 +16,8 @@ Create channels from Plex collections, Smart Collections, movies and series. Bui
 
 The guide has Compact and Cinematic modes, artwork, favorites, groups and reminders. Switch channels without leaving fullscreen, recall the previous channel or open the Quick Channel Guide with the remote. Manage your lineup under **Settings → Live TV**. You can also add your own authorized streams and optional XMLTV listings. [Live TV user guide](manual/live-tv.md)
 
+![Seó 1.2.0 Compact Live Guide in Green, with channel identities covered](assets/screenshots/v1.2.0/green-compact-guide.png)
+
 ## Browse your libraries
 
 - **Cinematic Home and Search** bring together featured titles, Continue Watching, Up Next and recent additions. [Home and navigation](manual/home.md)
@@ -34,6 +36,10 @@ The cinematic pause screen keeps the paused frame behind available title artwork
 ## Red and Green
 
 Red is the default interface. Green, also called Emerald Noir, uses a wider sidebar and its own cinematic layouts for browsing, title details and playback. Choose **Settings → General → Application Theme**. Seó remembers your choice. [Screenshot gallery](SCREENSHOTS.md)
+
+| Red | Green |
+| --- | --- |
+| ![Red General Settings in Seó 1.2.0](assets/screenshots/v1.2.0/red-general-clock.png) | ![Green General Settings in Seó 1.2.0, with library and profile details covered](assets/screenshots/v1.2.0/green-general-clock.png) |
 
 ## Manual and support
 

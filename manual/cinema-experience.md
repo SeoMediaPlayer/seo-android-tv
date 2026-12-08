@@ -2,6 +2,8 @@
 
 Open **Settings → Cinema Experience**, or choose **Cinema Trailers** from [Player Experience](player-experience.md). Cinema runs before eligible movie and TV episode playback. Live TV tunes directly to the channel.
 
+![Green Cinema Experience settings with library trailer sources and optional Intros pre-roll](../assets/screenshots/v1.2.0/green-cinema-experience.png)
+
 | Setting | Options and default |
 | --- | --- |
 | **Play Trailers Before Movies** | On or Off. Off by default. |
