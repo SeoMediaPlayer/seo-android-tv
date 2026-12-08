@@ -4,7 +4,7 @@ Plex Home lets people in a household use different profiles on the same TV. Plex
 
 ## Switch profiles
 
-![Plex Home profile picker with names and avatars hidden](../assets/screenshots/full-plex-profiles.png)
+[Plex Home profile picker with names and avatars hidden (earlier Seó screenshot)](../assets/screenshots/full-plex-profiles.png)
 
 1. Open **Settings → Plex Server → Change Plex user** when the choice is available.
 2. On **Who's Watching?**, choose a profile using the remote.

@@ -1,5 +1,16 @@
 # Release history
 
+## Seó 1.2.0
+
+- Seamless fullscreen Live TV channel switching, with channel identification, surfing, last-channel recall and Quick Channel Guide.
+- Application clock with browsing and pause visibility and 12- or 24-hour time.
+- Cinematic pause screen with title information and compact video controls.
+- Player Experience settings for auto play, countdown, Passout Protection, seeking, rewind-on-resume, and intro and credits markers.
+- Cinema Experience with playable Plex library trailers and optional pre-roll from an Intros library.
+- Local diagnostics and refreshed startup wording.
+
+[Seó 1.2.0 release notes and downloads](https://github.com/SeoMediaPlayer/seo-android-tv/releases/tag/v1.2.0)
+
 ## Seó 1.1.0
 
 - Original Red and optional Emerald Noir Green interfaces with persistent theme selection.

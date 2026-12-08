@@ -2,31 +2,23 @@
 
 Open **Settings** in the left rail. Move to a category to view its options. Defaults here describe a fresh setup. Saved preferences can differ.
 
-![General settings](../assets/screenshots/full-settings-general-full.png)
-
 ## General
 
 **Cinematic Backgrounds** defaults to on and controls the background presentation. **Application Theme** lets you choose Red or Green. Red is the default, and Seó remembers your selection.
 
-## Playback
+Red keeps the familiar navigation and title-detail layouts. Green (Emerald Noir) changes the layout as well as the accent color. It uses a wider sidebar, more prominent landscape artwork, cinematic collection cards and an episode list beside the selected episode’s details. Both themes use the same media, histories, guide and playback preferences.
 
-![Playback settings](../assets/screenshots/full-settings-playback.png)
+## Appearance and clock
 
-| Setting | Default | Effect |
-|---|---|---|
-| **Ask before resuming** | Off | Shows a resume choice on eligible videos with saved progress. |
-| **Movie & Collection Themes** | Off | Allows available themes to play on movie or collection details. |
-| **Theme Volume** | 20% | Offers 0% to 50% in five-point steps. |
-| **Automatically play the next episode** | Off | Starts the next available episode after the **Up Next** countdown. Use **Cancel** to stop it. |
-| **Video audio output** | Device automatic | Switches between the Android/device policy and **Decode to PCM**. |
-| **Match video frame rate** | Off | Lets Seó request a playback display frame rate where the device supports it. |
-| **Automatically skip TV intros** | Off | Uses eligible Plex intro markers to skip automatically. |
-| **Automatically skip TV credits** | Off | Uses eligible Plex credits markers on episodes. |
-| **Automatically skip movie credits** | Off | Uses eligible Plex credits markers on movies. |
+Open **Settings → Appearance**. **Display Clock** defaults to on and shows the device’s local time on browsing screens. **Time Format** offers **12-hour** (default) and **24-hour**. **Show Clock During Pause** defaults to on and applies when display is enabled and a supported movie or episode is genuinely paused. Active video playback and Live TV tuning do not show the clock.
+
+## Player Experience
+
+Use [Player Experience](player-experience.md) for auto play, seeking, markers and resume behavior. **Ask before resuming** and **Movie & Collection Themes** default to off. **Theme Volume** defaults to 20% and offers 0% to 50% in five-point steps. **Video audio output** offers **Device automatic** (default) or **Decode to PCM**. **Match video frame rate** defaults to off and requests a display mode where supported.
+
+[Cinema Experience](cinema-experience.md) has its own Settings entry and is also accessible from **Cinema Trailers** in Player Experience.
 
 ## Audio & Subtitles
-
-![Audio and subtitles settings](../assets/screenshots/full-settings-audio.png)
 
 **Preferred audio language** defaults to **Original / Automatic**. **Preferred subtitles** defaults to **Automatic / Forced Only**, and also offers **Off**. Both menus offer English, Spanish, French, German, Italian and Portuguese. Video files and Plex may supply different sets of tracks. During playback, use **Audio** or **Subtitles** for the active title.
 
@@ -48,7 +40,11 @@ Use **Discover catalog access** to configure or remove your TMDB read token. Use
 
 ## Live TV
 
-Open **Settings → Live TV** to manage personal channels, choose a Compact or Cinematic guide, and configure supported preview, guide, and source options. New channels can use Plex collections. Add your own authorized stream or playlist and optional XMLTV guide where supported.
+Open **Settings → Live TV** for **Guide Options**, **Manage Channels** and **Enhanced Tuning**. See [Personal Live TV](live-tv.md) for the setup and remote controls.
+
+## Diagnostics
+
+See [Diagnostics](diagnostics.md) for the on-device logs, playback markers, retention limits and export.
 
 ## About
 

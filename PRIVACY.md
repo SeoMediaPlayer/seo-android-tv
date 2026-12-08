@@ -25,6 +25,7 @@ Seó may store the following information locally:
 - Cached artwork and metadata.
 - Personal Live TV channel definitions, schedules, favorites, and optional user-supplied M3U stream or XMLTV guide addresses.
 - Information necessary to maintain application functionality.
+- Local diagnostic records about application activity, network status and playback. See [Diagnostics](manual/diagnostics.md) for controls and export.
 
 Plex credentials, TMDB credentials and saved Seerr session information use encrypted local storage backed by Android Keystore.
 
@@ -68,6 +69,8 @@ Users should leave this option disabled unless it is necessary and appropriate f
 ## 6. Data retention and deletion
 
 Locally stored information may remain on your device until it is removed through application controls, cache management, Android storage controls or uninstallation.
+
+Diagnostic records roll off after 24 hours or at the 25 MB storage limit. You can disable logging, clear the local records or choose to export them. Exported copies are managed separately.
 
 Users can:
 

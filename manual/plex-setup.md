@@ -25,7 +25,7 @@ See [Plex’s server setup guide](https://support.plex.tv/articles/200264746-qui
 
 ## Manage the connection
 
-![Plex Server settings with personal connection details hidden](../assets/screenshots/full-plex-settings.png)
+[Plex Server settings with personal connection details hidden (earlier Seó screenshot)](../assets/screenshots/full-plex-settings.png)
 
 - If the connected account or server is wrong, check **Settings → Plex Server**. **Switch Plex server** may appear when Seó has more than one known server. Otherwise choose from **Available Plex servers** when the list is shown.
 - If discovery fails, confirm the TV can reach the server, verify the account has access in Plex Web, then use **Retry server discovery** or **Reconnect to Plex** where shown.

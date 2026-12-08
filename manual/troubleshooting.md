@@ -8,9 +8,11 @@
 | Server missing | Confirm the same account can open the server in Plex Web. Check share permissions, current profile, network reachability and the server's state. |
 | Missing library or watched history | Check the active Plex Home profile and confirm that the server grants that profile access. |
 | Video buffers or falls back | Compare another title and open Stats for Geeks. Check Plex server load, server playback decision, connection and subtitle or audio track changes. |
+| Live TV channel unavailable | Check the active Plex profile and authorized source, then try Refresh Guide. See [Live TV](live-tv.md). |
+| Cinema plays fewer trailers than requested | Check for playable Trailer extras in the selected library pool. See [Cinema Experience](cinema-experience.md). |
 | Music format fails | Check the selected Music Audio preference and whether original-stream-only playback prevents conversion on this device. |
 | Discover is empty | Confirm Discover catalog access, network reachability and valid TMDB API Read Access Token. |
 | Seerr does not connect | Confirm its web interface is reachable from the TV network, check the URL and certificate, and use the intended account or profile. |
 | Requests unavailable | Confirm the Seerr account has permission and the title is eligible. Check existing Requests before sending again. |
 
-For step-by-step details, use the [Plex guide](plex-setup.md), [Seerr configuration](seerr-configuration.md) and [playback guide](video-playback.md). If a problem persists, open a report using the [support instructions](../SUPPORT.md).
+For step-by-step details, use the [Plex guide](plex-setup.md), [Seerr configuration](seerr-configuration.md) and [playback guide](video-playback.md). For intermittent playback problems, mark the session and follow [Diagnostics](diagnostics.md) before filing a report. If a problem persists, open a report using the [support instructions](../SUPPORT.md).

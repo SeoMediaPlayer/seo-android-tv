@@ -2,58 +2,43 @@
 
 # Seó for Android TV
 
-Seó (pronounced “show”) is a free, ad-free app for enjoying your Plex movies, TV shows and music on Android TV. Browse a cinematic Home screen with your remote, pick up where you left off, and switch between Plex Home profiles.
+Seó (pronounced “show”) is an independently developed, free, ad-free and closed-source Plex client and media player for Android TV. Browse your movies, shows and music with a TV remote, and turn your Plex library into a lineup of personal TV channels.
 
-## Download Seó
+## Download Seó 1.2.0
 
-[**Download Seo-AndroidTV-1.1.0.apk**](https://github.com/SeoMediaPlayer/seo-android-tv/releases/download/v1.1.0/Seo-AndroidTV-1.1.0.apk) · [Download SHA-256 checksum](https://github.com/SeoMediaPlayer/seo-android-tv/releases/download/v1.1.0/Seo-AndroidTV-1.1.0.apk.sha256) · [Release notes](https://github.com/SeoMediaPlayer/seo-android-tv/releases/tag/v1.1.0) · [Browse all releases](https://github.com/SeoMediaPlayer/seo-android-tv/releases)
+[**Download the Android TV APK**](https://github.com/SeoMediaPlayer/seo-android-tv/releases/download/v1.2.0/Seo-AndroidTV-1.2.0.apk) · [SHA-256 checksum](https://github.com/SeoMediaPlayer/seo-android-tv/releases/download/v1.2.0/Seo-AndroidTV-1.2.0.apk.sha256) · [Release notes](https://github.com/SeoMediaPlayer/seo-android-tv/releases/tag/v1.2.0) · [Latest release](https://github.com/SeoMediaPlayer/seo-android-tv/releases/latest)
 
-**Version:** 1.1.0 · **Package ID:** `io.github.dwdevaux_cmd.seo.androidtv` · **Requires:** Android TV 6.0 or later
+Seó requires Android TV 6.0 or later. NVIDIA Shield is the primary validation device. For an upgrade, open the signed APK over your existing public Seó installation and choose **Update**. Existing compatible data stays in place. For a new installation, transfer the APK to the TV, open it from a trusted installer, and pair your Plex account. [Download and verification](DOWNLOAD.md) · [Installation](manual/installation.md) · [First-time setup](manual/getting-started.md)
 
-NVIDIA Shield was the primary device used for release acceptance.
+## Personal Live TV
 
-[Download help and checksum verification](DOWNLOAD.md) · [Device compatibility](manual/compatibility.md)
+Create channels from Plex collections, Smart Collections, movies and series. Build a mixed movie-and-episode lineup, join a program in progress, or check what is coming up in **On Now**, **On Later** and the **Live Guide**.
 
-![Seó Home on Android TV with a cinematic backdrop and Continue Watching shelves](assets/screenshots/full-home.png)
+The guide has Compact and Cinematic modes, artwork, favorites, groups and reminders. Switch channels without leaving fullscreen, recall the previous channel or open the Quick Channel Guide with the remote. Manage your lineup under **Settings → Live TV**. You can also add your own authorized streams and optional XMLTV listings. [Live TV user guide](manual/live-tv.md)
 
-## What you can do
+## Browse your libraries
 
-Red remains the default. To switch to Emerald Noir, open **Settings → General → Application Theme → Green**. Your choice is saved.
+- **Cinematic Home and Search** bring together featured titles, Continue Watching, Up Next and recent additions. [Home and navigation](manual/home.md)
+- **Movies and TV Shows** offer library browsing, recommendations, season and episode navigation, and details with available cast and filmography. [Movies](manual/movies.md) · [Television](manual/television.md)
+- **Collections and franchises** group related movies and series. Resume an in-progress movie or play the next unwatched entry where available. [Collections](manual/collections.md)
+- **Plex Home profiles** let household members browse under their own library access and watch history. [Profile setup](manual/plex-home.md)
+- **Music** includes artists, albums, tracks, Plex playlists, queue controls, Now Playing and available lyrics. [Music](manual/music.md)
+- **Discover and Seerr** connect optional TMDB catalog browsing and library matching with movie and series requests from an authorized Seerr account. [Discover](manual/discover.md) · [Seerr setup](manual/seerr-configuration.md)
 
-| Feature | How it works |
-|---|---|
-| **Cinematic Home** | Browse featured titles and shelves for Continue Watching, Up Next and recent additions. Adjust cinematic backgrounds in Settings. |
-| **Movies and TV** | Browse and search your Plex libraries, switch between seasons and episodes, and resume videos from saved progress. |
-| **Plex Home** | Select a household profile and unlock it with its Plex Home PIN when required. Your profile determines library access and watch history. |
-| **Collections and franchises** | Browse collections, resume an in-progress movie, and play the next unwatched title. Green uses cinematic artwork with backdrop fallbacks. |
-| **Personal Live TV** | Build a lineup from your Plex collections and browse current and upcoming programs. Use the Compact or Cinematic guide, favorites, groups, and on-screen reminders. Bring your own authorized M3U streams and XMLTV listings. |
-| **Music and playlists** | Browse artists, albums, tracks and Plex playlists. Manage the queue, open Now Playing, and view available lyrics. |
-| **Discover and requests** | Connect TMDB to browse its catalog and find matches in your Plex library. Optionally connect Seerr to review and submit eligible requests using your account permissions. |
-| **Playback controls** | Seek, choose available audio and subtitles, and use chapter or skip controls where the title supports them. Open **Stats for Geeks** for available playback and Plex delivery details. |
+## Make playback your own
 
-## Screenshots
+Adjust auto play, the next-episode countdown, Passout Protection, seek intervals, rewind-on-resume and Plex marker skipping in **Player Experience**. **Cinema Experience** can play available Plex library trailers or local pre-roll before eligible movies and episodes. [Player Experience](manual/player-experience.md) · [Cinema Experience](manual/cinema-experience.md)
 
-[Browse the full-screen gallery](SCREENSHOTS.md) for Movies, Television, Collections, Music, playback controls, and setup.
+The cinematic pause screen keeps the paused frame behind available title artwork, metadata and playback information. Compact controls put seeking, audio, subtitles, chapters and Stats for Geeks within reach. An optional clock appears while browsing and during a genuine pause. [Video playback](manual/video-playback.md) · [Appearance settings](manual/settings.md#appearance-and-clock)
 
-## Already installed?
+## Red and Green
 
-Open the signed 1.1.0 APK on your TV and choose **Update**. Keep your existing installation to retain compatible settings and sign-in state. [Upgrade guide](manual/updating.md)
+Red is the default interface. Green, also called Emerald Noir, uses a wider sidebar and its own cinematic layouts for browsing, title details and playback. Choose **Settings → General → Application Theme**. Seó remembers your choice. [Screenshot gallery](SCREENSHOTS.md)
 
-## First time here?
+## Manual and support
 
-1. Download the APK above on a computer. Copy it to a USB drive or send it to your TV with a trusted file-transfer app.
-2. Open the APK on your TV with a file manager. If prompted, allow installation from that file manager. Select **Install**, then **Open**.
-3. In Seó, choose **Sign in with Plex**. On your phone or computer, visit [plex.tv/link](https://plex.tv/link) and enter the code from your TV. Select your server if prompted.
-4. Start browsing your Plex library. If you want more, set up [Discover with TMDB](manual/discover.md#set-up-catalog-access) or [connect Seerr](manual/seerr-configuration.md) for requests.
+[User manual](manual/README.md) · [Diagnostics](manual/diagnostics.md) · [Troubleshooting](manual/troubleshooting.md) · [FAQ](manual/faq.md) · [Support](SUPPORT.md) · [Release history](CHANGELOG.md)
 
-[First-time setup](manual/getting-started.md) · [Installation help](manual/installation.md)
+Use [GitHub Issues](https://github.com/SeoMediaPlayer/seo-android-tv/issues) for reproducible bugs and [r/SeoMediaPlayer](https://www.reddit.com/r/SeoMediaPlayer/) for discussion. Contact [seo.mediaplayer@gmail.com](mailto:seo.mediaplayer@gmail.com) for private licensing, privacy or security matters.
 
-## Help and feedback
-
-Seó is published by **Seó**. Use [GitHub Issues](https://github.com/SeoMediaPlayer/seo-android-tv/issues) for structured bug reports. For discussion, questions, and feedback, join [r/SeoMediaPlayer](https://www.reddit.com/r/SeoMediaPlayer/). For private licensing, privacy, or security inquiries, email [seo.mediaplayer@gmail.com](mailto:seo.mediaplayer@gmail.com).
-
-[User manual](manual/README.md) · [Troubleshooting](manual/troubleshooting.md) · [FAQ](manual/faq.md) · [Report a bug](SUPPORT.md) · [Security reports](SECURITY.md)
-
-[Privacy](PRIVACY.md) · [Distribution terms](LICENSE.md) · [Third-party notices](THIRD-PARTY-NOTICES.md) · [Release history](CHANGELOG.md)
-
-Seó is an independent, closed-source application. Plex, TMDB and Seerr are separate services with their own terms and trademarks. Seó is unaffiliated with those services.
+Seó is unaffiliated with Plex, TMDB and Seerr. These are separate services with their own terms and trademarks. [Privacy](PRIVACY.md) · [Distribution terms](LICENSE.md) · [Third-party notices](THIRD-PARTY-NOTICES.md) · [Security](SECURITY.md)

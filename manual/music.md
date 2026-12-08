@@ -4,7 +4,7 @@ Open **Music** in the rail to browse Plex music. If more than one music library 
 
 ## Browse Music
 
-![Music Home with featured and recently added albums](../assets/screenshots/full-music-home.png)
+[Music Home with featured and recently added albums (earlier Seó screenshot)](../assets/screenshots/full-music-home.png)
 
 ## Play an album, playlist, or track
 
@@ -17,7 +17,7 @@ The **Queue** view shows current and upcoming tracks. Depending on the row, it o
 
 ## Lyrics, background playback and sound quality
 
-![Music Now Playing with album artwork and playback controls](../assets/screenshots/full-music-now-playing.png)
+[Music Now Playing with album artwork and playback controls (earlier Seó screenshot)](../assets/screenshots/full-music-now-playing.png)
 
 Choose **Lyrics** in **Now Playing**. Lyrics depend on Plex metadata or an appropriate local lyric file. When shown, **Open lyric file** lets you select one through Android's file picker.
 

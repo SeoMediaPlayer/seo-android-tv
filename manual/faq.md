@@ -28,6 +28,14 @@ Check [Download Seó](../DOWNLOAD.md) for availability. GitHub Releases is the o
 
 Seó is designed for NVIDIA Shield. See [device compatibility](compatibility.md) for Android requirements and device limitations.
 
+## Where are my Live TV channels?
+
+Create or manage them in **Settings → Live TV → Manage Channels**. The [Live TV guide](live-tv.md) explains collection sources and authorized stream setup.
+
+## Where is the Seek Style setting?
+
+Seó 1.2.0 uses tap and hold behaviors on the focused playback timeline. Configure the short seek intervals in [Player Experience](player-experience.md).
+
 ## How do I report a bug?
 
 Open [Support](../SUPPORT.md) for the information to include and how to share it safely.

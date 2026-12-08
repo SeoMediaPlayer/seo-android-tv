@@ -4,7 +4,7 @@ During video playback, open the controls and select **Stats for Geeks**. The pan
 
 ## Video
 
-![Stats for Geeks showing video, audio and playback diagnostics](../assets/screenshots/full-stats-for-geeks.png)
+[Stats for Geeks showing video, audio and playback diagnostics (earlier Seó screenshot)](../assets/screenshots/full-stats-for-geeks.png)
 
 | Field | Meaning |
 |---|---|

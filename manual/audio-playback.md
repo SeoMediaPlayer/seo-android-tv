@@ -6,11 +6,11 @@ Seó can play music from your Plex library and audio tracks from Plex videos. Th
 
 Open the playback overlay and choose **Audio**. Where the stream exposes them, tracks can show a language, codec, channel count or track label. Choose **Subtitles** to select an available subtitle track or **Off** to turn them off. An audio or subtitle track can require a different delivery path on some files or devices.
 
-In **Settings** → **Audio & Subtitles**, choose your preferred languages. In **Settings** → **Playback**, **Video audio output** defaults to **Device automatic**. **Decode to PCM** requests local PCM output for video. The formats the device can decode or send to other equipment depend on the hardware and Android audio configuration.
+In **Settings** → **Audio & Subtitles**, choose your preferred languages. In **Settings → Player Experience**, **Video audio output** defaults to **Device automatic**. **Decode to PCM** requests local PCM output for video. The formats the device can decode or send to other equipment depend on the hardware and Android audio configuration.
 
 ## Music quality and fallback
 
-![Music playback information in Seó’s Now Playing screen](../assets/screenshots/full-music-now-playing.png)
+[Music playback information in Seó’s Now Playing screen (earlier Seó screenshot)](../assets/screenshots/full-music-now-playing.png)
 
 See the [Music guide](music.md) for playback and queue controls. Under **Settings** → **Music Audio**, Seó offers these controls.
 

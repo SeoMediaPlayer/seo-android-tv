@@ -4,17 +4,19 @@ Open a [movie](movies.md) or [episode](television.md) and choose **Play**. Choos
 
 ## Use the controls
 
-![Video playback controls with the seek bar, Audio, Subtitles and Stats for Geeks](../assets/screenshots/full-video-playback.png)
-
 - Press **OK** while the controls are hidden to show them. Use the directional pad to move through the overlay. The on-screen **Play** and **Pause** controls are available, and supported remotes can also use media keys.
-- Use **−10s** or **+30s** to jump. When seek is available, focus the timeline and press left or right to seek, or hold a direction for a preview and release to seek to that position.
+- Use the backward or forward control to jump by the configured interval (10 seconds back and 30 seconds forward by default). When seek is available, focus the timeline and press left or right to seek, or hold a direction for a preview and release to seek to that position.
 - Choose **Audio** to switch among available audio tracks. Choose **Subtitles** to pick a track or turn subtitles **Off**. Track availability depends on the file and playback path.
 - Choose **Chapters** when the video exposes chapter markers. Select a chapter to jump there.
 - Select **Stats for Geeks** to see [playback information](playback-information.md). Use **Exit** to return to browsing.
 
+## Cinematic pause
+
+Pause a supported movie or episode to keep the actual video frame behind available title artwork and metadata. The compact overlay shows progress and time. The available format information can include resolution, HDR, audio and subtitles. Use the directional pad to move from the timeline to play, seek, audio, subtitles, chapters and Stats for Geeks. The clock appears during a genuine pause when enabled in [Appearance](settings.md#appearance-and-clock).
+
 ## Skip intros or credits
 
-Seó can show **Skip Intro** and **Skip Credits** when Plex supplies a marker for the current segment. **Settings** → **Playback** offers separate automatic options for TV intros, TV credits, and movie credits. These switches default to off. Availability depends on the marked title and server analysis. Plex documents Plex Pass requirements for introducing these markers and for using these features in its supported clients. Follow the applicable Plex terms for your server and account. [Plex intro detection](https://support.plex.tv/articles/skip-content/) · [Plex credits detection](https://support.plex.tv/articles/credits-detection/)
+Open [Player Experience](player-experience.md) for Disabled, Manual and Automatic modes. An applicable Plex marker is required. When the title enters a marked segment in Manual mode, select **Skip Intro** or **Skip Credits**.
 
 ## Understand how Plex sends the video
 

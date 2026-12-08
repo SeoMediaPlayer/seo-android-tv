@@ -11,9 +11,9 @@ You can skip this step if you only want to use your Plex library.
 3. Paste the token using a paired remote keyboard or type it on the TV. Select **Save** and wait for Seó to check it. Keep the token out of screenshots and support reports.
 4. Return to **Discover** in the left rail. To remove or replace the token later, return to **Discover catalog access**.
 
-![Discover and Seerr entry points in Settings](../assets/screenshots/full-discover-config.png)
+[Discover and Seerr entry points in Settings (earlier Seó screenshot)](../assets/screenshots/full-discover-config.png)
 
-![Discover before catalog access is configured](../assets/screenshots/full-discover-unconfigured.png)
+[Discover before catalog access is configured (earlier Seó screenshot)](../assets/screenshots/full-discover-unconfigured.png)
 
 ## Browse titles
 
@@ -26,6 +26,8 @@ You can skip this step if you only want to use your Plex library.
 ## Search your library and the catalog
 
 Open **Search** in the rail. Choose **My Library** for Plex, **Discover** for TMDB, or **All** for both groups. Search the Discover results by movie or television category. Your current Plex permissions determine what appears in library results.
+
+In Green, use **Featured Genres** or **Pick a Mood** where available to browse by category. Catalog entries and request actions depend on your connected services and permissions.
 
 ## Request a title
 
