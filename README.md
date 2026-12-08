@@ -16,7 +16,7 @@ Create channels from Plex collections, Smart Collections, movies and series. Bui
 
 The guide has Compact and Cinematic modes, artwork, favorites, groups and reminders. Switch channels without leaving fullscreen, recall the previous channel or open the Quick Channel Guide with the remote. Manage your lineup under **Settings → Live TV**. You can also add your own authorized streams and optional XMLTV listings. [Live TV user guide](manual/live-tv.md)
 
-![Seó 1.2.0 Compact Live Guide in Green, with channel identities covered](assets/screenshots/v1.2.0/green-compact-guide.png)
+![Seó 1.2.0 Cinematic Live Guide in Green, showing channel artwork, program details and the schedule](assets/screenshots/v1.2.0/green-cinematic-guide.png)
 
 ## Browse your libraries
 
@@ -32,6 +32,8 @@ The guide has Compact and Cinematic modes, artwork, favorites, groups and remind
 Adjust auto play, the next-episode countdown, Passout Protection, seek intervals, rewind-on-resume and Plex marker skipping in **Player Experience**. **Cinema Experience** can play available Plex library trailers or local pre-roll before eligible movies and episodes. [Player Experience](manual/player-experience.md) · [Cinema Experience](manual/cinema-experience.md)
 
 The cinematic pause screen keeps the paused frame behind available title artwork, metadata and playback information. Compact controls put seeking, audio, subtitles, chapters and Stats for Geeks within reach. An optional clock appears while browsing and during a genuine pause. [Video playback](manual/video-playback.md) · [Appearance settings](manual/settings.md#appearance-and-clock)
+
+![Compact playback controls over a full-screen movie on a personal Live TV channel](assets/screenshots/v1.2.0/red-compact-playback-controls.png)
 
 ## Red and Green
 

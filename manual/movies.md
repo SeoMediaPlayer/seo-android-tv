@@ -4,7 +4,7 @@ Select a movie library in the left rail. **Recommended** shows shelves that can 
 
 ## Find a title
 
-[Movies Library poster grid (earlier Seó screenshot)](../assets/screenshots/full-movies-library.png)
+![Red Movies Library poster grid](../assets/screenshots/v1.2.0/red-movies-library-current.png)
 
 - In **Library**, choose a title sort to jump using the alphabet index. The index is available with title sorting. Choose **Recently Added** to browse by date added.
 - Open **Advanced filters** from the library header for additional Plex-backed browse filters.
@@ -13,7 +13,7 @@ Select a movie library in the left rail. **Recommended** shows shelves that can 
 
 ## Use movie details
 
-[Movie Details with graphical title, format badges and cast (earlier Seó screenshot)](../assets/screenshots/full-movie-details.png)
+![Red movie details with title logo, format badges and cast](../assets/screenshots/v1.2.0/red-movie-details-current.png)
 
 Select a poster to view the title. Choose **Play**, or **Resume** when this Plex user has a saved position. When offered, **Start Over** begins again. **Versions** appears when Plex reports multiple playable versions. Choose a listed version or **Automatic** to let Seó select it.
 

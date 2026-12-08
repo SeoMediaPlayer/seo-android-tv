@@ -4,6 +4,8 @@ Plex collections group related media. A Smart Collection uses Plex server rules 
 
 ## Browse collection members
 
+![Red movie collection artwork and member counts](../assets/screenshots/v1.2.0/red-collections-current.png)
+
 [Collection Details with a vertical poster grid (earlier Seó screenshot)](../assets/screenshots/full-collection-details.png)
 
 1. Select a movie or television library in the rail and open **Collections**.

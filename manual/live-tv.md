@@ -19,9 +19,15 @@ The lineup and channel surfing follow alphabetical channel names. Seó uses avai
 
 ## On Now, On Later and Live Guide
 
-![Green Compact Live Guide with channel identifiers and logos covered](../assets/screenshots/v1.2.0/green-compact-guide.png)
+| On Now | On Later |
+| --- | --- |
+| ![Red On Now program cards](../assets/screenshots/v1.2.0/red-on-now-current.png) | ![Red On Later program cards and scheduled start times](../assets/screenshots/v1.2.0/red-on-later-current.png) |
 
-Compact mode is shown with the information banner off.
+| Cinematic | Compact |
+| --- | --- |
+| ![Green Cinematic Live Guide with program artwork and the banner](../assets/screenshots/v1.2.0/green-cinematic-guide.png) | ![Green Compact Live Guide with the information banner off](../assets/screenshots/v1.2.0/green-compact-guide.png) |
+
+![Red Recent Channels panel with Random Channel and Close controls](../assets/screenshots/v1.2.0/red-recent-channels.png)
 
 - **On Now** browses programs that are airing. **On Later** browses upcoming programming. Highlight a title for available artwork, timing and descriptions.
 - **Live Guide** arranges channels and programs along a timeline. Select an airing program to tune, or open an upcoming program for its details and reminder options. Use groups and favorites to narrow the view.
@@ -29,6 +35,14 @@ Compact mode is shown with the information banner off.
 - **Recent Channels** opens a row of recently watched channels that are still available to tune. Select one to return to it.
 
 ## Fullscreen tuning with the remote
+
+| Identification banner | Quick Channel Guide |
+| --- | --- |
+| ![Current and next program in the Red tuning banner](../assets/screenshots/v1.2.0/red-live-identification-at-tune.png) | ![Quick Channel Guide over live video in Red](../assets/screenshots/v1.2.0/red-live-quick-guide-current.png) |
+
+| Compact playback controls | Mini Guide |
+| --- | --- |
+| ![Compact Red Live TV controls over full-screen video](../assets/screenshots/v1.2.0/red-compact-playback-controls.png) | ![Red Mini Guide with current program and channel actions](../assets/screenshots/v1.2.0/red-live-mini-guide.png) |
 
 With **Enhanced channel surfing** on and playback controls hidden:
 

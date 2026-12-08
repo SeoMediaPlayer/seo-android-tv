@@ -4,11 +4,11 @@ Open a television library from the left rail. **Recommended** can include **Cont
 
 ## Browse the library
 
-[TV Shows Library poster grid (earlier Seó screenshot)](../assets/screenshots/full-tv-library.png)
+![Red TV Shows Recommended with a featured episode and Continue Watching](../assets/screenshots/v1.2.0/red-tv-recommended-current.png)
 
 ## Open a series or episode
 
-[Seasons and the selected season’s episode list (earlier Seó screenshot)](../assets/screenshots/full-tv-seasons.png)
+![Red series details with season cards and the episode list below](../assets/screenshots/v1.2.0/red-tv-details-current.png)
 
 1. Select a series poster to view series details. Select a season to see its episodes. For a series with one season, Seó can present the episode list directly.
 2. Select an episode to see its title and available details. Use **Go to Series** when shown to return from an episode to the parent series.

@@ -4,6 +4,8 @@ Open a [movie](movies.md) or [episode](television.md) and choose **Play**. Choos
 
 ## Use the controls
 
+![Compact video controls during Red Live TV playback](../assets/screenshots/v1.2.0/red-compact-playback-controls.png)
+
 - Press **OK** while the controls are hidden to show them. Use the directional pad to move through the overlay. The on-screen **Play** and **Pause** controls are available, and supported remotes can also use media keys.
 - Use the backward or forward control to jump by the configured interval (10 seconds back and 30 seconds forward by default). When seek is available, focus the timeline and press left or right to seek, or hold a direction for a preview and release to seek to that position.
 - Choose **Audio** to switch among available audio tracks. Choose **Subtitles** to pick a track or turn subtitles **Off**. Track availability depends on the file and playback path.

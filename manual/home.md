@@ -4,7 +4,7 @@ Home brings together titles from your active Plex user and the libraries availab
 
 ## Use the remote
 
-[Cinematic Home with a featured movie and Continue Watching (earlier Seó screenshot)](../assets/screenshots/full-home.png)
+![Red Home showing a featured series and Continue Watching](../assets/screenshots/v1.2.0/red-home-current.png)
 
 Press the directional pad to move the red focus highlight. Press **OK** to open the highlighted item or activate a button. Press **Back** to leave details or a dialog and return to browsing. Use up and down to move between shelves, then left and right to browse their tiles. On the featured title, **Details** opens its information. When the featured title can be played, its playback action starts or resumes it.
 

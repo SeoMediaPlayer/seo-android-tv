@@ -4,7 +4,7 @@ Open **Music** in the rail to browse Plex music. If more than one music library 
 
 ## Browse Music
 
-[Music Home with featured and recently added albums (earlier Seó screenshot)](../assets/screenshots/full-music-home.png)
+![Red Music Home with a featured album and recently added albums](../assets/screenshots/v1.2.0/red-music-home.png)
 
 ## Play an album, playlist, or track
 
