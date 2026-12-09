@@ -54,7 +54,11 @@ With **Enhanced channel surfing** on and playback controls hidden:
 | **OK** | Show the channel identification banner when enabled. Press OK while it is visible for playback controls. With the banner off, OK opens controls directly. |
 | **Back** | Close an open overlay or panel first. With overlays closed, Back returns to the guide when enhanced surfing is enabled. **Back to Guide** is also available in the controls. |
 
-The identification banner shows the channel and current program, with episode details and next-program information where available. Use the playback controls for **Audio**, **Subtitles**, **Stats for Geeks** and **Mini Guide**. With Mini Guide disabled, the comparable entry is **Channel Options**. Where available, **Watch from Beginning** restarts the current program and **Return to Live** jumps back to its scheduled position.
+The translucent identification banner keeps live video visible behind the channel, current program, episode details and next-program information where available. Use the playback controls for **Audio**, **Subtitles**, **Stats for Geeks** and **Mini Guide**. With Mini Guide disabled, the comparable entry is **Channel Options**. Where available, **Watch from Beginning** restarts the current program and **Return to Live** jumps back to its scheduled position.
+
+When you pause a personal channel, the cinematic pause screen keeps the video frame visible and shows available program artwork, episode or movie information, playback formats and the optional clock. The compact controls retain **Mini Guide** and **Back to Guide**.
+
+Seó respects a reliably marked primary audio track. When its language is unknown and English is available, Seó prefers English. Use **Audio** to choose a different track for the current program. Plex can offer different tracks when a stream is recovered.
 
 ## Live TV settings
 
@@ -65,7 +69,7 @@ From the sidebar select **Settings → Live TV**. Use the directional pad to foc
 | **Guide Options → Appearance** | Compact or Cinematic mode, a 2-, 3-, 4- or 6-hour timeline, and an information banner for the selected mode. |
 | **Guide Options → Viewing** | Live Video Preview and Preview Audio, Watch from Beginning, Mini Guide, Plex viewing reports, and optional startup in Live TV with last-channel resume. |
 | **Guide Options → Programming** | 1–14 guide days, default movie and episode order, repeat protection, Refresh Guide, and Reset Programming Schedule. Reset restarts personal schedules while keeping channel configurations. |
-| **Guide Options → Channel Sources** | Automatic Smart Collection channels, Automatic synchronization, and Check Plex Tuner. This check reports DVR configuration. Seó 1.2.0 does not play Plex tuner channels. |
+| **Guide Options → Channel Sources** | Automatic Smart Collection channels, Automatic synchronization, and Check Plex Tuner. This check reports DVR configuration. Plex tuner channel playback is unavailable. |
 | **Enhanced Tuning** | Channel identification banner, a 3-, 5-, 7- or 10-second banner duration (default 5), Enhanced channel surfing, Quick Channel Guide and Remember last watched channel. Quick Channel Guide requires enhanced surfing. These switches default to on. |
 
 **Program Reminders** lists reminders you have set in the guide. **Backup and Restore**, also in Guide Options, provides local channel configuration backup tools. Keep backup files private.

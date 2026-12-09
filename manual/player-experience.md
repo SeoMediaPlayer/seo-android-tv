@@ -19,7 +19,7 @@ While **Up Next** is displayed, you can start the next episode or cancel. **Cine
 
 ## Seeking style
 
-For a short jump, use the backward or forward control, or tap Left or Right on the focused timeline. For hold-to-seek, hold a direction on the focused timeline, watch the target preview, then release to seek. Seó 1.2.0 provides this behavior directly in the timeline. There is no separate **Seek Style** selector.
+For a short jump, use the backward or forward control, or tap Left or Right on the focused timeline. For hold-to-seek, hold a direction on the focused timeline, watch the target preview, then release to seek. Seó 1.3.0 provides this behavior directly in the timeline. There is no separate **Seek Style** selector.
 
 In Manual skip mode, select **Skip Intro** or **Skip Credits** when offered. In Automatic mode, Seó uses eligible markers directly. Media without the relevant markers plays normally. [Plex intro detection](https://support.plex.tv/articles/skip-content/) · [Plex credits detection](https://support.plex.tv/articles/credits-detection/)
 

@@ -14,7 +14,7 @@ Open a [movie](movies.md) or [episode](television.md) and choose **Play**. Choos
 
 ## Cinematic pause
 
-Pause a supported movie or episode to keep the actual video frame behind available title artwork and metadata. The compact overlay shows progress and time. The available format information can include resolution, HDR, audio and subtitles. Use the directional pad to move from the timeline to play, seek, audio, subtitles, chapters and Stats for Geeks. The clock appears during a genuine pause when enabled in [Appearance](settings.md#appearance-and-clock).
+Pause a supported movie, episode or personal Live TV program to keep the actual video frame behind available title artwork and metadata. The compact overlay shows progress and time. The available format information can include resolution, HDR, audio and subtitles. Use the directional pad to move from the timeline to play, seek, audio, subtitles, chapters and Stats for Geeks. The clock appears during a genuine pause when enabled in [Appearance](settings.md#appearance-and-clock).
 
 ## Skip intros or credits
 
@@ -26,4 +26,8 @@ Open [Player Experience](player-experience.md) for Disabled, Manual and Automati
 - **Direct Stream** has Plex repackage compatible tracks in a different container. Video may be copied while another track is converted. Check the separate video and audio lines if Plex reports conversions.
 - **Transcoding** converts part of the stream to a format Plex and the player can use. Server capacity and selected tracks can affect whether it succeeds.
 
-Seó can attempt server remux or conversion after an eligible playback failure. Check **Plex playback method** and **Requested path** in [Stats for Geeks](playback-information.md) to distinguish the method Plex reports from the app's request. Compatibility also depends on the file, network, TV hardware, Android version and connected audio equipment. [Plex streaming methods](https://support.plex.tv/articles/200250387-streaming-media-direct-play-and-direct-stream/)
+## Automatic playback recovery
+
+Seó starts with Direct Play when available. An eligible container or decoding error can trigger a compatible Plex remux. If the remux is unavailable or hits another eligible failure, Seó can ask Plex to transcode. Seó resumes from the requested position when it can, including the scheduled position on a personal Live TV channel. Audio and subtitles depend on the tracks Plex makes available. Conversion can change HDR and audio formats.
+
+Check **Plex playback method** and **Requested path** in [Stats for Geeks](playback-information.md) to distinguish the method Plex reports from the app's request. If the supported attempts are exhausted, Seó shows the playback error. Compatibility also depends on the file, network, hardware and server configuration. [Plex streaming methods](https://support.plex.tv/articles/200250387-streaming-media-direct-play-and-direct-stream/)

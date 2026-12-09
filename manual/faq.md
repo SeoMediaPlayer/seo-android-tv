@@ -18,7 +18,7 @@ Core Plex library use does not depend on either. Configure TMDB for the external
 
 ## Will it play every file in its original format?
 
-Original playback depends on the file, Plex, Android and your TV or receiver. Read the [playback guide](video-playback.md) and compare the actual method in [Stats for Geeks](playback-information.md).
+Original playback depends on the file, Plex, Android and your TV or receiver. For some compatibility errors, Seó can try a Plex remux or transcode while preserving your playback position when supported. Read the [playback guide](video-playback.md) and compare the actual method in [Stats for Geeks](playback-information.md).
 
 ## Can I get it through Google Play?
 
@@ -34,7 +34,7 @@ Create or manage them in **Settings → Live TV → Manage Channels**. The [Live
 
 ## Where is the Seek Style setting?
 
-Seó 1.2.0 uses tap and hold behaviors on the focused playback timeline. Configure the short seek intervals in [Player Experience](player-experience.md).
+Seó uses tap and hold behaviors on the focused playback timeline. Configure the short seek intervals in [Player Experience](player-experience.md).
 
 ## How do I report a bug?
 

@@ -37,7 +37,7 @@ During video playback, open the controls and select **Stats for Geeks**. The pan
 | Container | The media container type when available. |
 | Plex playback method | Plex's report of **Direct Play**, **Direct Stream**, or **Transcoding**. **Unavailable** means the session data could not provide it. |
 | Requested path | Which path Seó requested, such as the original part, server remux or server transcode. |
-| Recovery trigger | A reason for attempting playback recovery, when available. |
+| Recovery trigger | A reason for attempting playback recovery, when available. A remux may copy the original video while Plex converts an audio track. Check the video and audio details separately. |
 | Rebuffer events | Count and completed duration of observed interruptions after playback starts. |
 | Display mode | Physical width and height of the current display mode. |
 | HDMI encoded output | The panel explicitly shows that the player has no encoded HDMI output reading. Consult receiver or TV diagnostics to verify delivered output. |

@@ -1,8 +1,10 @@
-# Seó 1.2.0 screenshots
+# Seó screenshots
 
 Production Seó on NVIDIA Shield. These full-screen captures show the Red and Green themes. Public copies are 1920 × 1080. Opaque masks cover private profile, library, or diagnostic details where needed. Media artwork and video frames belong to their respective rights holders.
 
-[User manual](manual/README.md) · [Seó 1.2.0 release](https://github.com/SeoMediaPlayer/seo-android-tv/releases/tag/v1.2.0)
+[User manual](manual/README.md) · [Seó 1.3.0 release](https://github.com/SeoMediaPlayer/seo-android-tv/releases/tag/v1.3.0)
+
+The Red and Green examples below were captured in Seó 1.2.0. See the [Live TV guide](manual/live-tv.md) for 1.3.0 banner and pause-screen changes.
 
 ## Personal Live TV
 

@@ -1,5 +1,13 @@
 # Release history
 
+## Seó 1.3.0
+
+- Added bounded Plex playback recovery for eligible compatibility errors. Seó tries to remux first and can fall back to conversion when supported.
+- Refined the Live TV channel banner and extended the cinematic pause screen to personal Live TV in both themes.
+- Improved automatic Live TV audio language selection and added more detail to playback diagnostics and recovery reporting.
+
+[Seó 1.3.0 release notes and downloads](https://github.com/SeoMediaPlayer/seo-android-tv/releases/tag/v1.3.0)
+
 ## Seó 1.2.0
 
 - Seamless fullscreen Live TV channel switching, with channel identification, surfing, last-channel recall and Quick Channel Guide.

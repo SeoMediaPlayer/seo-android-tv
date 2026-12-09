@@ -7,7 +7,7 @@
 | Plex code expired | Start a new pairing attempt in Seó and enter its new code at Plex. Keep the code private. |
 | Server missing | Confirm the same account can open the server in Plex Web. Check share permissions, current profile, network reachability and the server's state. |
 | Missing library or watched history | Check the active Plex Home profile and confirm that the server grants that profile access. |
-| Video buffers or falls back | Compare another title and open Stats for Geeks. Check Plex server load, server playback decision, connection and subtitle or audio track changes. |
+| Video buffers or falls back | Compare another title and open Stats for Geeks. Check Plex server load, the reported method, and any recovery trigger. If playback still fails, mark the session from Diagnostics so the attempted methods and media details can be correlated. |
 | Live TV channel unavailable | Check the active Plex profile and authorized source, then try Refresh Guide. See [Live TV](live-tv.md). |
 | Cinema plays fewer trailers than requested | Check for playable Trailer extras in the selected library pool. See [Cinema Experience](cinema-experience.md). |
 | Music format fails | Check the selected Music Audio preference and whether original-stream-only playback prevents conversion on this device. |
