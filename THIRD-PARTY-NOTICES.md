@@ -6,6 +6,7 @@ Seó uses third-party software and can connect to the services below.
 
 | Components | License or applicable notice |
 | --- | --- |
+| ZXing Core 3.5.3 | Apache License 2.0. [ZXing](https://github.com/zxing/zxing). |
 | AndroidX, Jetpack Compose, Android TV, Lifecycle, Media3 | Apache License 2.0. [AndroidX](https://android.googlesource.com/platform/frameworks/support/), [Media3](https://github.com/androidx/media). |
 | Kotlin, kotlinx.coroutines, kotlinx.serialization | Apache License 2.0. Artifact-specific bundled notices also apply. [Kotlin](https://github.com/JetBrains/kotlin), [Coroutines](https://github.com/Kotlin/kotlinx.coroutines), [Serialization](https://github.com/Kotlin/kotlinx.serialization). |
 | Coil, Accompanist, OkHttp, Okio, Guava | Apache License 2.0. [Coil](https://github.com/coil-kt/coil), [Accompanist](https://github.com/google/accompanist), [OkHttp](https://github.com/lysine-dev/okhttp), [Okio](https://github.com/lysine-dev/okio), [Guava](https://github.com/google/guava). |

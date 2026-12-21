@@ -4,9 +4,9 @@
 
 Seó (pronounced “show”) is an independently developed, free, ad-free and closed-source Plex client and media player for Android TV. Browse your movies, shows and music with a TV remote, and turn your Plex library into a lineup of personal TV channels.
 
-## Download Seó 1.3.0
+## Download Seó 1.4.0
 
-[**Download the Android TV APK**](https://github.com/SeoMediaPlayer/seo-android-tv/releases/download/v1.3.0/Seo-AndroidTV-1.3.0.apk) · [SHA-256 checksum](https://github.com/SeoMediaPlayer/seo-android-tv/releases/download/v1.3.0/Seo-AndroidTV-1.3.0.apk.sha256) · [Release notes](https://github.com/SeoMediaPlayer/seo-android-tv/releases/tag/v1.3.0) · [Latest release](https://github.com/SeoMediaPlayer/seo-android-tv/releases/latest)
+[**Download the Android TV APK**](https://github.com/SeoMediaPlayer/seo-android-tv/releases/download/v1.4.0/Seo-AndroidTV-1.4.0.apk) · [SHA-256 checksum](https://github.com/SeoMediaPlayer/seo-android-tv/releases/download/v1.4.0/Seo-AndroidTV-1.4.0.apk.sha256) · [Release notes](https://github.com/SeoMediaPlayer/seo-android-tv/releases/tag/v1.4.0) · [Latest release](https://github.com/SeoMediaPlayer/seo-android-tv/releases/latest)
 
 Seó requires Android TV 6.0 or later. NVIDIA Shield is the primary validation device. For an upgrade, open the signed APK over your existing public Seó installation and choose **Update**. Existing compatible data stays in place. For a new installation, transfer the APK to the TV, open it from a trusted installer, and pair your Plex account. [Download and verification](DOWNLOAD.md) · [Installation](manual/installation.md) · [First-time setup](manual/getting-started.md)
 
@@ -18,7 +18,7 @@ The guide has Compact and Cinematic modes, artwork, favorites, groups and remind
 
 ![Seó 1.2.0 Cinematic Live Guide in Green, showing channel artwork, program details and the schedule](assets/screenshots/v1.2.0/green-cinematic-guide.png)
 
-In 1.3.0 the channel banner lets the video show through, and personal Live TV gains the cinematic pause screen and smarter audio-language selection. [Live TV guide](manual/live-tv.md)
+Schedule movies and episodes by original air date, scan a QR code for Plex sign-in and set movie and TV theme volumes separately. [What changed in 1.4.0](RELEASE-NOTES-1.4.0.md)
 
 ## Browse your libraries
 

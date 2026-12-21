@@ -85,3 +85,12 @@ From the sidebar select **Settings → Live TV**. Use the directional pad to foc
 Use **Manage Channels → Add Live Stream** to enter a stream you are authorized to use or choose **Import M3U Playlist**. Supply an optional XMLTV feed and channel ID to map guide listings. Test imported streams in **Manage Channels** before expecting them to appear in the guide. Playback depends on the source, format and device. Seó does not include a bundled internet-channel catalog or TV subscription.
 
 If a personal channel is missing, check the active Plex profile, channel availability and source, then try **Refresh Guide**. See [troubleshooting](troubleshooting.md) and [video playback](video-playback.md).
+
+## Choosing an episode order
+
+- Choose **Original Air Date** to weave episodes from different series and dated movies into one timeline. A program that aired between two parts stays between them.
+- Choose **Shuffle Series (Sequential Episodes)** to vary which show comes up while keeping each show's episodes in order. Sequential schedules keep matching (1) and (2) episodes together.
+- Balanced channels vary the order of movies and episode blocks. Multi-series rotations give shorter shows more turns.
+- Rebuilding a guide can start an ordered channel farther into its lineup. Subsequent programs follow the channel's order.
+
+Air-date ordering depends on Plex metadata. Undated items follow dated ones. When airtimes are unavailable, same-day episodes use season and series information to break ties. This can differ from the broadcast order.

@@ -37,3 +37,7 @@ See [Plex’s server setup guide](https://support.plex.tv/articles/200264746-qui
 Seó is free. Plex sets its own rules for account access, remote playback, and server features. Plex’s remote-playback requirements list an active Plex Pass on the server admin or viewer’s account or an active Remote Watch Pass on the viewer’s account for affected remote personal video playback. Plex also lists separate Plex Pass requirements for generating intro markers on the server and for using its intro-skipping feature. Seó uses markers supplied by the server. [Plex intro requirements](https://support.plex.tv/articles/skip-content/). Verify the current rules for your account before relying on remote streaming. [Plex remote playback requirements](https://support.plex.tv/articles/requirements-for-remote-playback-of-personal-media/) · [Plex remote access setup](https://support.plex.tv/articles/200289506-remote-access/).
 
 Continue with [Plex Home profiles](plex-home.md) or [troubleshooting](troubleshooting.md).
+
+## Sign in with a phone
+
+Scan the QR code on the pairing screen to open the displayed Plex address. Enter the code from your TV and follow the prompts on your phone.

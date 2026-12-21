@@ -18,7 +18,7 @@ Open **Settings → Appearance**. **Display Clock** defaults to on and shows the
 
 ## Player Experience
 
-Use [Player Experience](player-experience.md) for auto play, seeking, markers and resume behavior. **Ask before resuming** and **Movie & Collection Themes** default to off. **Theme Volume** defaults to 20% and offers 0% to 50% in five-point steps. **Video audio output** offers **Device automatic** (default) or **Decode to PCM**. **Match video frame rate** defaults to off and requests a display mode where supported.
+Use [Player Experience](player-experience.md) for auto play, seeking, markers and resume behavior. **Ask before resuming** and **Movie & Collection Themes** default to off. **Movie Theme Volume** defaults to 20%. **TV Theme Volume** defaults to 25% and offers 0% to 50% in five-point steps. **Video audio output** offers **Device automatic** (default) or **Decode to PCM**. **Match video frame rate** defaults to off and requests a display mode where supported.
 
 [Cinema Experience](cinema-experience.md) has its own Settings entry and is also accessible from **Cinema Trailers** in Player Experience.
 
@@ -53,3 +53,7 @@ See [Diagnostics](diagnostics.md) for the on-device logs, playback markers, rete
 ## About
 
 **About** shows the Seó version and build number, device and Android version, Plex server status, and TMDB attribution. For a support report, include the version and device model and omit account details and server addresses.
+
+## Library appearance
+
+Choose the starting page and title style independently for movies and TV. Enable **Display Hero Banner** to show the highlighted title above the grid.

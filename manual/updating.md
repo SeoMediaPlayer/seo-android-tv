@@ -7,3 +7,7 @@
 5. Open the app and verify the displayed version and expected data.
 
 Replace `DOWNLOADED_APK_FILENAME` with the newer APK’s filename. Android compares package identity, signer and version code for an in-place update. If the signer differs, a version is rejected or the expected upgrade prompt is missing, stop and check the release page. Uninstalling can remove local settings and sign-in state. Use the matching upgrade path or report the discrepancy through [support](../SUPPORT.md).
+
+## Updating to 1.4.0
+
+Use the [signed APK](../DOWNLOAD.md) to update in place. If Android reports a signature conflict, stop and check the installer before changing the existing app.
